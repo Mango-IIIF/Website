@@ -11,7 +11,7 @@
     "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
-    "@mango-iiif/iiif-viewer": "^0.11.0",
+    "@mango-iiif/iiif-viewer": "^0.13.0",
     "@mango-iiif/lychee": "^0.6.0",
     "@mango-iiif/story": "^0.4.0",
     "bootstrap": "^5.3.9",

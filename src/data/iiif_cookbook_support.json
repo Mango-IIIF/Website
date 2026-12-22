@@ -44,7 +44,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0001-mvm-image/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0001-mvm-image/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported. Renders the image correctly using Mango's default ImageRenderer and OpenSeadragon."
     },
     {
       "categoryIds": [
@@ -56,7 +56,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0002-mvm-audio/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0002-mvm-audio/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported through @mango-iiif/av and its Media Chrome audio player."
     },
     {
       "categoryIds": [
@@ -68,7 +68,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0003-mvm-video/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0003-mvm-video/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported through @mango-iiif/av and its Media Chrome video player."
     },
     {
       "categoryIds": [
@@ -79,7 +79,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0004-canvas-size/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0004-canvas-size/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported. OpenSeadragon automatically scales and fits image coordinates to differing canvas aspect ratios."
     },
     {
       "categoryIds": [
@@ -91,7 +91,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0005-image-service/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0005-image-service/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported. Integrates with standard IIIF Image API services (v2 and v3) via OpenSeadragon for multi-tile deep zoom."
     },
     {
       "categoryIds": [
@@ -102,7 +102,8 @@
       "url": "https://iiif.io/api/cookbook/recipe/0006-text-language/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0006-text-language/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "github": "https://github.com/Mango-IIIF/Mango/issues/11",
+      "notes": "Fully supported. Handles IIIF language maps, selecting the active locale (English, French, Spanish, Welsh) dynamically."
     },
     {
       "categoryIds": [
@@ -113,7 +114,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0007-string-formats/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0007-string-formats/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported. Sanitizes and renders basic HTML formatting inside labels, summaries, and metadata lists."
     },
     {
       "categoryIds": [
@@ -124,7 +125,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0008-rights/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0008-rights/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported. Parses the rights field and displays the license details in the metadata panel."
     },
     {
       "categoryIds": [
@@ -136,7 +137,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0009-book-1/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0009-book-1/manifest.json",
       "support": "Yes",
-      "notes": "Could be more centred"
+      "notes": "Fully supported. Displays sequential canvas thumbnails and permits navigating through multiple image canvases."
     },
     {
       "categoryIds": [
@@ -147,9 +148,9 @@
       "name": "Viewing direction and Its Effect on Navigation (viewingDirection)",
       "url": "https://iiif.io/api/cookbook/recipe/0010-book-2-viewing-direction/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0010-book-2-viewing-direction/manifest-rtl.json",
-      "support": "Partial",
+      "support": "Yes",
       "github": "https://github.com/Mango-IIIF/Mango/issues/17",
-      "notes": "thumnails need to be in reverse order"
+      "notes": "Fully supported. Applies viewingDirection (left-to-right, right-to-left, top-to-bottom, bottom-to-top) to two-page spreads, continuous scroll orientation, navigation arrows, and thumbnail strip direction."
     },
     {
       "categoryIds": [
@@ -159,9 +160,9 @@
       "name": "Book 'behavior' Variations (continuous, individuals) (behaviorimage)",
       "url": "https://iiif.io/api/cookbook/recipe/0011-book-3-behavior/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0011-book-3-behavior/manifest-continuous.json",
-      "support": "Partial",
+      "support": "Yes",
       "github": "https://github.com/Mango-IIIF/Mango/issues/18",
-      "notes": "Only suport in vertical"
+      "notes": "Fully supported. Respects paged, individuals, and continuous manifest behaviors for initial layout selection and page spread grouping."
     },
     {
       "categoryIds": [
@@ -174,7 +175,7 @@
       "manifest": "https://iiif.io/api/cookbook/recipe/0013-placeholderCanvas/manifest.json",
       "support": "Yes",
       "github": "https://github.com/Mango-IIIF/Mango/issues/19",
-      "notes": ""
+      "notes": "Fully supported. Resolves canvas- and manifest-level placeholderCanvas images as AV posters, thumbnail fallbacks, and smooth crossfading OpenSeadragon previews."
     },
     {
       "categoryIds": [
@@ -187,7 +188,7 @@
       "manifest": "https://iiif.io/api/cookbook/recipe/0014-accompanyingcanvas/manifest.json",
       "support": "No",
       "github": "https://github.com/Mango-IIIF/Mango/issues/20",
-      "notes": ""
+      "notes": "Not yet supported."
     },
     {
       "categoryIds": [
@@ -199,7 +200,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0015-start/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0015-start/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported. Respects the start property and begins playback of time-based media at the specified timestamp."
     },
     {
       "categoryIds": [
@@ -210,7 +211,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0017-transcription-av/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0017-transcription-av/manifest.json",
       "support": "Yes",
-      "notes": "Can switch transcripts"
+      "notes": "Fully supported. Text renderings are loaded by the @mango-iiif/av transcript component."
     },
     {
       "categoryIds": [
@@ -221,7 +222,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0019-html-in-annotations/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0019-html-in-annotations/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported. HTML annotations targeting canvases are parsed and rendered correctly as interactive overlays."
     },
     {
       "categoryIds": [
@@ -232,7 +233,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0021-tagging/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0021-tagging/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported. Text annotation tags are resolved and listed inside the annotations sidebar panel."
     },
     {
       "categoryIds": [
@@ -244,7 +245,7 @@
       "manifest": "https://iiif.io/api/cookbook/recipe/0022-linking-with-a-hotspot/manifest.json",
       "support": "No",
       "github": "https://github.com/Mango-IIIF/Mango/issues/22",
-      "notes": ""
+      "notes": "Hotspot annotation links targeting other canvases or external web resources do not automatically trigger redirection."
     },
     {
       "categoryIds": [
@@ -254,9 +255,9 @@
       "name": "Table of Contents for Book Chapters (structures)",
       "url": "https://iiif.io/api/cookbook/recipe/0024-book-4-toc/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0024-book-4-toc/manifest.json",
-      "support": "No",
+      "support": "Yes",
       "github": "https://github.com/Mango-IIIF/Mango/issues/23",
-      "notes": ""
+      "notes": "Fully supported. Renders Presentation 2 and 3 Range hierarchies in the Contents panel with expandable sections, active canvas tracking, and canvas/region navigation."
     },
     {
       "categoryIds": [
@@ -268,7 +269,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0026-toc-opera/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0026-toc-opera/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported. Renders ranges as clickable video/audio chapters that seek to the specific start times during playback."
     },
     {
       "categoryIds": [
@@ -278,9 +279,9 @@
       "name": "Alternative Page Sequences",
       "url": "https://iiif.io/api/cookbook/recipe/0027-alternative-page-order/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0027-alternative-page-order/manifest.json",
-      "support": "Partial",
+      "support": "No",
       "github": "https://github.com/Mango-IIIF/Mango/issues/24",
-      "notes": ""
+      "notes": "Not yet supported. Only the primary sequence is loaded and Presentation 3 sequence Ranges are not yet exposed."
     },
     {
       "categoryIds": [
@@ -290,9 +291,9 @@
       "name": "Metadata on any Resource (metadata)",
       "url": "https://iiif.io/api/cookbook/recipe/0029-metadata-anywhere/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0029-metadata-anywhere/manifest.json",
-      "support": "Partial",
+      "support": "Yes",
       "github": "https://github.com/Mango-IIIF/Mango/issues/25",
-      "notes": ""
+      "notes": "Fully supported. Displays manifest-level and active canvas-level metadata, summaries, rights, attribution, homepage, rendering, and seeAlso fields in the metadata panel."
     },
     {
       "categoryIds": [
@@ -303,7 +304,8 @@
       "url": "https://iiif.io/api/cookbook/recipe/0030-multi-volume/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0030-multi-volume/collection.json",
       "support": "Yes",
-      "notes": ""
+      "github": "https://github.com/Mango-IIIF/Mango/issues/26",
+      "notes": "Fully supported. Loads the nested Collection and provides collection navigation for selecting and viewing its individual volume Manifests."
     },
     {
       "categoryIds": [
@@ -313,9 +315,8 @@
       "name": "Multiple Volumes in a Single Bound Volume",
       "url": "https://iiif.io/api/cookbook/recipe/0031-bound-multivolume/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0031-bound-multivolume/manifest.json",
-      "support": "Partial",
-      "github": "https://github.com/Mango-IIIF/Mango/issues",
-      "notes": ""
+      "support": "Yes",
+      "notes": "Fully supported. Renders the manifest's Range hierarchy in the Contents panel as an interactive volume and section index."
     },
     {
       "categoryIds": [
@@ -326,7 +327,8 @@
       "url": "https://iiif.io/api/cookbook/recipe/0032-collection/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0032-collection/collection.json",
       "support": "Yes",
-      "notes": ""
+      "github": "https://github.com/Mango-IIIF/Mango/issues/12",
+      "notes": "Collections open in the collection navigator sidebar, and selecting a Manifest renders it while preserving the Collection tree."
     },
     {
       "categoryIds": [
@@ -336,9 +338,9 @@
       "name": "Multiple Choice of Images in a Single View (Canvas)",
       "url": "https://iiif.io/api/cookbook/recipe/0033-choice/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0033-choice/manifest.json",
-      "support": "No",
+      "support": "Yes",
       "github": "https://github.com/Mango-IIIF/Mango/issues/27",
-      "notes": ""
+      "notes": "Fully supported. Choice image layers are resolved with localized labels and can be solo-selected or blended in the Layers panel."
     },
     {
       "categoryIds": [
@@ -348,9 +350,9 @@
       "name": "Foldouts, Flaps, and Maps (behavior)",
       "url": "https://iiif.io/api/cookbook/recipe/0035-foldouts/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0035-foldouts/manifest.json",
-      "support": "Partial",
+      "support": "Yes",
       "github": "https://github.com/Mango-IIIF/Mango/issues/28",
-      "notes": ""
+      "notes": "Fully supported. Honors non-paged and facing-pages canvas behaviors in two-page spreads (keeping solo pages and foldouts out of pairs) and scales paired canvases proportionally by height."
     },
     {
       "categoryIds": [
@@ -362,7 +364,7 @@
       "manifest": "https://iiif.io/api/cookbook/recipe/0036-composition-from-multiple-images/manifest.json",
       "support": "No",
       "github": "https://github.com/Mango-IIIF/Mango/issues/29",
-      "notes": ""
+      "notes": "Not yet supported."
     },
     {
       "categoryIds": [
@@ -373,7 +375,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0040-image-rotation-service/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0040-image-rotation-service/manifest-service.json",
       "support": "Yes",
-      "notes": "Image not showing"
+      "notes": "Fully supported for ImageApiSelector and IIIF Image API URI rotation/mirroring inside OpenSeadragon."
     },
     {
       "categoryIds": [
@@ -384,8 +386,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0045-css/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0045-css/manifest.json",
       "support": "Partial",
-      "github": "https://github.com/Mango-IIIF/Mango/issues",
-      "notes": "CSS not showing"
+      "notes": "SpecificResource HTML bodies and safe allowlisted CSS rules (color, background-color, border-color, stroke, fill, typography) work for inline CssStylesheet annotations and opt-in CORS-enabled external stylesheets (config.annotations.loadExternalStylesheets), but iiif.io serves this recipe's external style.css without a CORS header so browsers block safe fetch-based loading."
     },
     {
       "categoryIds": [
@@ -395,9 +396,9 @@
       "name": "Linking to Web Page of an Object (homepage)",
       "url": "https://iiif.io/api/cookbook/recipe/0047-homepage/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0047-homepage/manifest.json",
-      "support": "No",
+      "support": "Yes",
       "github": "https://github.com/Mango-IIIF/Mango/issues/30",
-      "notes": ""
+      "notes": "Fully supported. Manifest homepage links are resolved in the active language and displayed in the metadata panel."
     },
     {
       "categoryIds": [
@@ -407,9 +408,9 @@
       "name": "Linking to Structured Metadata (seeAlso)",
       "url": "https://iiif.io/api/cookbook/recipe/0053-seeAlso/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0053-seeAlso/manifest.json",
-      "support": "No",
+      "support": "Yes",
       "github": "https://github.com/Mango-IIIF/Mango/issues/31",
-      "notes": ""
+      "notes": "Fully supported. Manifest seeAlso structured metadata links are displayed in the metadata panel."
     },
     {
       "categoryIds": [
@@ -420,7 +421,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0064-opera-one-canvas/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0064-opera-one-canvas/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported through @mango-iiif/av source sequencing and temporal chapter navigation."
     },
     {
       "categoryIds": [
@@ -431,7 +432,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0065-opera-multiple-canvases/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0065-opera-multiple-canvases/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported through the shared @mango-iiif/av controller for multi-Canvas playback and chapters."
     },
     {
       "categoryIds": [
@@ -442,7 +443,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0074-multiple-language-captions/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0074-multiple-language-captions/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported. @mango-iiif/av exposes language-aware caption and subtitle tracks in Media Chrome."
     },
     {
       "categoryIds": [
@@ -452,9 +453,9 @@
       "name": "Scholarly Annotation of a Poetry Reading",
       "url": "https://iiif.io/api/cookbook/recipe/0103-poetry-reading-annotations/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0103-poetry-reading-annotations/manifest.json",
-      "support": "Partial",
+      "support": "Yes",
       "github": "https://github.com/Mango-IIIF/Mango/issues/35",
-      "notes": "Annotation not clickable"
+      "notes": "Fully supported. Commenting annotations with temporal targets display their AnnotationPage label and time range, seek playback on click, and highlight in sync with audio playback."
     },
     {
       "categoryIds": [
@@ -464,9 +465,9 @@
       "name": "Image Thumbnail for Manifest (thumbnail)",
       "url": "https://iiif.io/api/cookbook/recipe/0117-add-image-thumbnail/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0117-add-image-thumbnail/manifest.json",
-      "support": "No",
+      "support": "Yes",
       "github": "https://github.com/Mango-IIIF/Mango/issues/36",
-      "notes": ""
+      "notes": "Fully supported. Manifest thumbnail resources are resolved before falling back to canvas thumbnails."
     },
     {
       "categoryIds": [
@@ -477,7 +478,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0118-multivalue/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0118-multivalue/manifest.json",
       "support": "Yes",
-      "notes": "Image not loading"
+      "notes": "Fully supported. Preserves multi-value language map entries as distinct lines in the metadata panel while selecting the active locale."
     },
     {
       "categoryIds": [
@@ -488,7 +489,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0135-annotating-point-in-canvas/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0135-annotating-point-in-canvas/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported. Renders HTML/SVG point markers precisely on the zoomable image canvas."
     },
     {
       "categoryIds": [
@@ -500,7 +501,7 @@
       "manifest": "https://iiif.io/api/cookbook/recipe/0139-geolocate-canvas-fragment/manifest.json",
       "support": "No",
       "github": "https://github.com/Mango-IIIF/Mango/issues/37",
-      "notes": ""
+      "notes": "Geographic coordinate parsing and map layer integrations are not supported."
     },
     {
       "categoryIds": [
@@ -510,9 +511,9 @@
       "name": "Locate a Manifest on a Web Map",
       "url": "https://iiif.io/api/cookbook/recipe/0154-geo-extension/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0154-geo-extension/manifest.json",
-      "support": "No",
+      "support": "Yes",
       "github": "https://github.com/Mango-IIIF/Mango/issues/44",
-      "notes": "Shows in Metadata section"
+      "notes": "Fully supported for manifest-level navPlace Point features rendered on an OpenLayers map in the metadata panel."
     },
     {
       "categoryIds": [
@@ -523,9 +524,8 @@
       "name": "Load Manifest Beginning with a Specific Canvas (start)",
       "url": "https://iiif.io/api/cookbook/recipe/0202-start-canvas/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0202-start-canvas/manifest.json",
-      "support": "No",
-      "github": "https://github.com/Mango-IIIF/Mango/issues",
-      "notes": "Works"
+      "support": "Yes",
+      "notes": "Fully supported. Respects Presentation 3 start and Presentation 2 startCanvas when no explicit initial canvas index is configured."
     },
     {
       "categoryIds": [
@@ -536,7 +536,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0219-using-caption-file/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0219-using-caption-file/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported. @mango-iiif/av loads caption and subtitle tracks into the video player."
     },
     {
       "categoryIds": [
@@ -546,9 +546,8 @@
       "name": "Adding Thumbnail Navigation and no-nav to a Video Resource",
       "url": "https://iiif.io/api/cookbook/recipe/0229-behavior-ranges/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0229-behavior-ranges/manifest.json",
-      "support": "Partial",
-      "github": "https://github.com/Mango-IIIF/Mango/issues",
-      "notes": ""
+      "support": "Yes",
+      "notes": "Fully supported. Filters no-nav Ranges and renders thumbnail-nav Ranges as an interactive visual thumbnail strip and chapter grid with live playback sync."
     },
     {
       "categoryIds": [
@@ -558,9 +557,9 @@
       "name": "Navigation by Chronology (navDate)",
       "url": "https://iiif.io/api/cookbook/recipe/0230-navdate/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0230-navdate/navdate-collection.json",
-      "support": "No",
+      "support": "Yes",
       "github": "https://github.com/Mango-IIIF/Mango/issues/40",
-      "notes": ""
+      "notes": "Fully supported for Collections via @mango-iiif/collection-navigator Date view with adaptive navDate discovery."
     },
     {
       "categoryIds": [
@@ -571,7 +570,8 @@
       "url": "https://iiif.io/api/cookbook/recipe/0234-provider/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0234-provider/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "github": "https://github.com/Mango-IIIF/Mango/issues/41",
+      "notes": "Fully supported. Displays provider labels, logos, homepage links, and associated data links in the manifest information interface."
     },
     {
       "categoryIds": [
@@ -583,7 +583,7 @@
       "manifest": "https://iiif.io/api/cookbook/recipe/0240-navPlace-on-canvases/manifest.json",
       "support": "No",
       "github": "https://github.com/Mango-IIIF/Mango/issues/39",
-      "notes": ""
+      "notes": "Geographic metadata (navPlace on canvases) is not integrated with a web map."
     },
     {
       "categoryIds": [
@@ -593,9 +593,8 @@
       "name": "Tagging with an External Resource",
       "url": "https://iiif.io/api/cookbook/recipe/0258-tagging-external-resource/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0258-tagging-external-resource/manifest.json",
-      "support": "Partial",
-      "github": "https://github.com/Mango-IIIF/Mango/issues",
-      "notes": ""
+      "support": "Yes",
+      "notes": "Fully supported. External SpecificResource body links (such as Wikidata entities) are displayed as clickable links in the annotations panel."
     },
     {
       "categoryIds": [
@@ -606,7 +605,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0261-non-rectangular-commenting/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0261-non-rectangular-commenting/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported. Renders complex polygon paths over the OpenSeadragon viewport via SVG overlay."
     },
     {
       "categoryIds": [
@@ -617,7 +616,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0266-full-canvas-annotation/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0266-full-canvas-annotation/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported. Full canvas comment annotations are listed in the side drawer."
     },
     {
       "categoryIds": [
@@ -627,9 +626,8 @@
       "name": "Embedded or referenced Annotations",
       "url": "https://iiif.io/api/cookbook/recipe/0269-embedded-or-referenced-annotations/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0269-embedded-or-referenced-annotations/manifest.json",
-      "support": "No",
-      "github": "https://github.com/Mango-IIIF/Mango/issues",
-      "notes": "No media source resolved for this canvas yet."
+      "support": "Yes",
+      "notes": "Fully supported. Embedded and externally referenced AnnotationPages are fetched and displayed."
     },
     {
       "categoryIds": [
@@ -640,9 +638,9 @@
       "name": "Missing Images in a Sequence",
       "url": "https://iiif.io/api/cookbook/recipe/0283-missing-image/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0283-missing-image/manifest.json",
-      "support": "Partial",
+      "support": "Yes",
       "github": "https://github.com/Mango-IIIF/Mango/issues/13",
-      "notes": "Breaks viewer"
+      "notes": "Fully supported. A missing canvas displays a user-facing unavailable-media message while canvas navigation remains available."
     },
     {
       "categoryIds": [
@@ -652,9 +650,9 @@
       "name": "Addressing a Spatial Region",
       "url": "https://iiif.io/api/cookbook/recipe/0299-region/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0299-region/manifest.json",
-      "support": "No",
+      "support": "Yes",
       "github": "https://github.com/Mango-IIIF/Mango/issues/14",
-      "notes": ""
+      "notes": "Fully supported. Unwraps SpecificResource and ImageApiSelector region parameters and clips the tile source in OpenSeadragon."
     },
     {
       "categoryIds": [
@@ -665,8 +663,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0306-linking-annotations-to-manifests/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0306-linking-annotations-to-manifests/annotationpage.json",
       "support": "No",
-      "github": "https://github.com/Mango-IIIF/Mango/issues",
-      "notes": ""
+      "notes": "Example manifest not working."
     },
     {
       "categoryIds": [
@@ -678,7 +675,7 @@
       "manifest": "https://iiif.io/api/cookbook/recipe/0309-annotation-collection/manifest.json",
       "support": "No",
       "github": "https://github.com/Mango-IIIF/Mango/issues/15",
-      "notes": ""
+      "notes": "Not yet supported."
     },
     {
       "categoryIds": [
@@ -690,7 +687,7 @@
       "manifest": "https://iiif.io/api/cookbook/recipe/0318-navPlace-navDate/collection.json",
       "support": "No",
       "github": "https://github.com/Mango-IIIF/Mango/issues/45",
-      "notes": ""
+      "notes": "Combined geographic (navPlace) and temporal (navDate) mapping views are not supported."
     },
     {
       "categoryIds": [
@@ -700,9 +697,8 @@
       "name": "Annotate specific images or layers",
       "url": "https://iiif.io/api/cookbook/recipe/0326-annotating-image-layer/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0326-annotating-image-layer/manifest.json",
-      "support": "No",
-      "github": "https://github.com/Mango-IIIF/Mango/issues",
-      "notes": ""
+      "support": "Yes",
+      "notes": "Fully supported. Resolves layer-targeted annotations (including nested resource annotations and ImageApiSelector regions)."
     },
     {
       "categoryIds": [
@@ -712,9 +708,8 @@
       "name": "Annotating in Multiple Languages",
       "url": "https://iiif.io/api/cookbook/recipe/0346-multilingual-annotation-body/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0346-multilingual-annotation-body/manifest.json",
-      "support": "No",
-      "github": "https://github.com/Mango-IIIF/Mango/issues",
-      "notes": ""
+      "support": "Yes",
+      "notes": "Fully supported. Multilingual annotation bodies and Choice groups select the viewer's active language."
     },
     {
       "categoryIds": [
@@ -725,7 +720,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0377-image-in-annotation/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0377-image-in-annotation/manifest.json",
       "support": "Yes",
-      "notes": ""
+      "notes": "Fully supported. Renders static or service-based images inside HTML annotations."
     },
     {
       "categoryIds": [
@@ -737,7 +732,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0434-choice-av/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0434-choice-av/manifest.json",
       "support": "Yes",
-      "notes": "Error, pipelinstatus, causes player to flicker and not allow access to choice"
+      "notes": "Fully supported. @mango-iiif/av normalizes Choice bodies and provides synchronized source selection."
     },
     {
       "categoryIds": [
@@ -748,8 +743,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0466-link-for-loading-manifest/",
       "manifest": "",
       "support": "No",
-      "github": "https://github.com/Mango-IIIF/Mango/issues",
-      "notes": ""
+      "notes": "IIIF Content State JSON is not yet decoded at the viewer entry point, so a content-state link cannot resolve and open its referenced Manifest."
     },
     {
       "categoryIds": [
@@ -760,8 +754,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0485-contentstate-canvas-region/",
       "manifest": "https://iiif.io/api/cookbook/recipe/0485-contentstate-canvas-region/annotation.json",
       "support": "No",
-      "github": "https://github.com/Mango-IIIF/Mango/issues",
-      "notes": ""
+      "notes": "IIIF Content State JSON is currently treated as a Manifest instead of being decoded, so Mango does not open the target Canvas and spatial region."
     },
     {
       "categoryIds": [
@@ -773,7 +766,7 @@
       "manifest": "https://iiif.io/api/cookbook/recipe/0489-multimedia-canvas/manifest.json",
       "support": "Partial",
       "github": "https://github.com/Mango-IIIF/Mango/issues/42",
-      "notes": ""
+      "notes": "Audio and video play, but complex layout grids overlapping on a single timeline have minor presentation issues."
     },
     {
       "categoryIds": [
@@ -785,7 +778,7 @@
       "manifest": "https://iiif.io/api/cookbook/recipe/0540-link-for-opening-multiple-canvases/annotation.json",
       "support": "No",
       "github": "https://github.com/Mango-IIIF/Mango/issues/43",
-      "notes": ""
+      "notes": "IIIF Content State JSON is not yet decoded at the viewer entry point, so the requested canvases and layout are not opened."
     },
     {
       "categoryIds": [
@@ -796,8 +789,7 @@
       "url": "https://iiif.io/api/cookbook/recipe/0599-drag-and-drop/",
       "manifest": "",
       "support": "Partial",
-      "github": "https://github.com/Mango-IIIF/Mango/issues",
-      "notes": ""
+      "notes": "Raw IIIF manifest URLs and JSON files can be dropped, but the text/plain IIIF Content State JSON used by this recipe is not yet decoded."
     },
     {
       "categoryIds": [
@@ -811,6 +803,17 @@
       "support": "Yes",
       "notes": "Audio playback with a supplementary WebVTT transcript.",
       "source": "Mango test"
+    },
+    {
+      "categoryIds": [
+        "iiif-properties"
+      ],
+      "id": "0046",
+      "name": "Providing Alternative Representations (rendering)",
+      "url": "https://iiif.io/api/cookbook/recipe/0046-rendering/",
+      "manifest": "https://iiif.io/api/cookbook/recipe/0046-rendering/manifest.json",
+      "support": "Yes",
+      "notes": "Fully supported. Manifest rendering links are displayed in the metadata panel alongside their format."
     }
   ]
 }
